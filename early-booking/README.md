@@ -14,7 +14,7 @@ Published with GitHub Pages at **`https://ibos-cy-digital.github.io/cyprus-map/e
 - Small print: "Discounts on request for new 2027 bookings confirmed by the deadline. Conditions apply."
 
 **Right: countdown and carousel**
-- A slim glass countdown (days, hours, minutes, seconds, with flip digits) to **30 November 2026, 23:59 Cyprus time**, with the deadline line next to it.
+- A slim glass countdown (days, hours, minutes, seconds, with flip digits) to **31 January 2027, 23:59 Cyprus time** (extended from 30 November 2026), with the deadline line next to it.
 - A 3D orbit of four concave offer cards (236 × 260 px on desktop):
 
 | Card | Discount | Main button | Second link |

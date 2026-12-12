@@ -14,7 +14,7 @@
   'use strict';
 
   /* Early booking ends at this moment, Cyprus time (EET, UTC+2 in November). */
-  var DEADLINE = Date.parse('2026-11-30T23:59:59+02:00');
+  var DEADLINE = Date.parse('2027-01-31T23:59:59+02:00');
   var BASE_HOLD = 2800;          // ms on the base photo before the first card
   var CARD_HOLD = 6500;          // ms each open card stays
   var TURN = 1100;               // ms for the orbit to turn
